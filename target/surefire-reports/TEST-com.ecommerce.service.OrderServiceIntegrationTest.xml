@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.ecommerce.service.OrderServiceIntegrationTest" time="0.022" tests="47" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="17"/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.class.path" value="/home/percy811/Desktop/ST/Project/target/test-classes:/home/percy811/Desktop/ST/Project/target/classes:/home/percy811/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.9.3/junit-jupiter-api-5.9.3.jar:/home/percy811/.m2/repository/org/opentest4j/opentest4j/1.2.0/opentest4j-1.2.0.jar:/home/percy811/.m2/repository/org/junit/platform/junit-platform-commons/1.9.3/junit-platform-commons-1.9.3.jar:/home/percy811/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/home/percy811/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.9.3/junit-jupiter-engine-5.9.3.jar:/home/percy811/.m2/repository/org/junit/platform/junit-platform-engine/1.9.3/junit-platform-engine-1.9.3.jar:/home/percy811/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.9.3/junit-jupiter-params-5.9.3.jar:"/>
+    <property name="java.vm.vendor" value="Ubuntu"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="java.vendor.url" value="https://ubuntu.com/"/>
+    <property name="user.timezone" value="Asia/Kolkata"/>
+    <property name="os.name" value="Linux"/>
+    <property name="java.vm.specification.version" value="17"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="/usr/lib/jvm/java-17-openjdk-amd64/lib"/>
+    <property name="sun.java.command" value="/home/percy811/Desktop/ST/Project/target/surefire/surefirebooter-20251126002909574_3.jar /home/percy811/Desktop/ST/Project/target/surefire 2025-11-26T00-29-09_536-jvmRun1 surefire-20251126002909574_1tmp surefire_0-20251126002909574_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="/home/percy811/Desktop/ST/Project/target/test-classes:/home/percy811/Desktop/ST/Project/target/classes:/home/percy811/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.9.3/junit-jupiter-api-5.9.3.jar:/home/percy811/.m2/repository/org/opentest4j/opentest4j/1.2.0/opentest4j-1.2.0.jar:/home/percy811/.m2/repository/org/junit/platform/junit-platform-commons/1.9.3/junit-platform-commons-1.9.3.jar:/home/percy811/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/home/percy811/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.9.3/junit-jupiter-engine-5.9.3.jar:/home/percy811/.m2/repository/org/junit/platform/junit-platform-engine/1.9.3/junit-platform-engine-1.9.3.jar:/home/percy811/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.9.3/junit-jupiter-params-5.9.3.jar:"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/home/percy811"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-07-15"/>
+    <property name="java.home" value="/usr/lib/jvm/java-17-openjdk-amd64"/>
+    <property name="file.separator" value="/"/>
+    <property name="basedir" value="/home/percy811/Desktop/ST/Project"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="/home/percy811/Desktop/ST/Project/target/surefire/surefirebooter-20251126002909574_3.jar"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="17.0.16+8-Ubuntu-0ubuntu122.04.1"/>
+    <property name="user.name" value="percy811"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="6.16.3-76061603-generic"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="localRepository" value="/home/percy811/.m2/repository"/>
+    <property name="java.vendor.url.bug" value="https://bugs.launchpad.net/ubuntu/+source/openjdk-17"/>
+    <property name="java.io.tmpdir" value="/tmp"/>
+    <property name="java.version" value="17.0.16"/>
+    <property name="user.dir" value="/home/percy811/Desktop/ST/Project"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="native.encoding" value="UTF-8"/>
+    <property name="java.library.path" value="/usr/java/packages/lib:/usr/lib/x86_64-linux-gnu/jni:/lib/x86_64-linux-gnu:/usr/lib/x86_64-linux-gnu:/usr/lib/jni:/lib:/usr/lib"/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="java.vendor" value="Ubuntu"/>
+    <property name="java.vm.version" value="17.0.16+8-Ubuntu-0ubuntu122.04.1"/>
+    <property name="java.specification.maintenance.version" value="1"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="61.0"/>
+  </properties>
+  <testcase name="testOrderIdGenerationUniqueness" classname="com.ecommerce.service.OrderServiceIntegrationTest" time="0.001"/>
+  <testcase name="testGetTotalOrderCount" classname="com.ecommerce.service.OrderServiceIntegrationTest" time="0"/>
+  <testcase name="testGetOrder" classname="com.ecommerce.service.OrderServiceIntegrationTest" time="0.001"/>
+  <testcase name="testStatusTransitionShippedToRefunded" classname="com.ecommerce.service.OrderServiceIntegrationTest" time="0.001"/>
+  <testcase name="testPlaceOrderFailsWhenPaymentFails" classname="com.ecommerce.service.OrderServiceIntegrationTest" time="0.001"/>
+  <testcase name="testPlaceOrderFailsForEmptyOrder" classname="com.ecommerce.service.OrderServiceIntegrationTest" time="0"/>
+  <testcase name="testCalculateOrderTotalsJustAbove10000Boundary" classname="com.ecommerce.service.OrderServiceIntegrationTest" time="0.001"/>
+  <testcase name="testCalculateOrderTotalsAtExactly5000Boundary" classname="com.ecommerce.service.OrderServiceIntegrationTest" time="0"/>
+  <testcase name="testPlaceOrderSuccessfully" classname="com.ecommerce.service.OrderServiceIntegrationTest" time="0.001"/>
+  <testcase name="testAddItemToOrderFailsForNonExistentOrder" classname="com.ecommerce.service.OrderServiceIntegrationTest" time="0"/>
+  <testcase name="testCreateOrderThrowsExceptionForEmptyCustomerId" classname="com.ecommerce.service.OrderServiceIntegrationTest" time="0"/>
+  <testcase name="testCalculateOrderTotalsAtDiscountCapBoundary" classname="com.ecommerce.service.OrderServiceIntegrationTest" time="0.001"/>
+  <testcase name="testCreateOrder" classname="com.ecommerce.service.OrderServiceIntegrationTest" time="0"/>
+  <testcase name="testRefundOrderSuccessfully" classname="com.ecommerce.service.OrderServiceIntegrationTest" time="0"/>
+  <testcase name="testGetCustomerOrders" classname="com.ecommerce.service.OrderServiceIntegrationTest" time="0"/>
+  <testcase name="testCalculateOrderTotalsAtExactly10000Boundary" classname="com.ecommerce.service.OrderServiceIntegrationTest" time="0.001"/>
+  <testcase name="testPlaceOrderFailsForNonExistentOrder" classname="com.ecommerce.service.OrderServiceIntegrationTest" time="0"/>
+  <testcase name="testPlaceOrderRollsBackInventoryOnInsufficientStock" classname="com.ecommerce.service.OrderServiceIntegrationTest" time="0"/>
+  <testcase name="testMultipleConcurrentOrders" classname="com.ecommerce.service.OrderServiceIntegrationTest" time="0.001"/>
+  <testcase name="testCreateOrderThrowsExceptionForNullCustomerId" classname="com.ecommerce.service.OrderServiceIntegrationTest" time="0"/>
+  <testcase name="testCalculateOrderTotalsWithRegularCustomer" classname="com.ecommerce.service.OrderServiceIntegrationTest" time="0"/>
+  <testcase name="testStatusTransitionConfirmedToCancelled" classname="com.ecommerce.service.OrderServiceIntegrationTest" time="0"/>
+  <testcase name="testRefundOrderFailsForNonRefundableOrder" classname="com.ecommerce.service.OrderServiceIntegrationTest" time="0"/>
+  <testcase name="testUpdateOrderStatusWithValidTransition" classname="com.ecommerce.service.OrderServiceIntegrationTest" time="0.001"/>
+  <testcase name="testGetOrdersByStatus" classname="com.ecommerce.service.OrderServiceIntegrationTest" time="0"/>
+  <testcase name="testStatusTransitionConfirmedToProcessing" classname="com.ecommerce.service.OrderServiceIntegrationTest" time="0"/>
+  <testcase name="testStatusTransitionDeliveredToRefunded" classname="com.ecommerce.service.OrderServiceIntegrationTest" time="0"/>
+  <testcase name="testUpdateOrderStatusWithInvalidTransition" classname="com.ecommerce.service.OrderServiceIntegrationTest" time="0"/>
+  <testcase name="testPlaceOrderWithNetBanking" classname="com.ecommerce.service.OrderServiceIntegrationTest" time="0"/>
+  <testcase name="testCalculateOrderTotalsWithGoldCustomer" classname="com.ecommerce.service.OrderServiceIntegrationTest" time="0.001"/>
+  <testcase name="testRemoveItemFromOrder" classname="com.ecommerce.service.OrderServiceIntegrationTest" time="0"/>
+  <testcase name="testCalculateOrderTotalsAppliesBulkDiscount" classname="com.ecommerce.service.OrderServiceIntegrationTest" time="0"/>
+  <testcase name="testStatusTransitionProcessingToCancelled" classname="com.ecommerce.service.OrderServiceIntegrationTest" time="0.001"/>
+  <testcase name="testGetOrderForInvalidIds(String)[1]" classname="com.ecommerce.service.OrderServiceIntegrationTest" time="0.001"/>
+  <testcase name="testGetOrderForInvalidIds(String)[2]" classname="com.ecommerce.service.OrderServiceIntegrationTest" time="0"/>
+  <testcase name="testGetOrderForInvalidIds(String)[3]" classname="com.ecommerce.service.OrderServiceIntegrationTest" time="0"/>
+  <testcase name="testCalculateOrderTotalsJustAbove5000Boundary" classname="com.ecommerce.service.OrderServiceIntegrationTest" time="0"/>
+  <testcase name="testCancelOrderSuccessfully" classname="com.ecommerce.service.OrderServiceIntegrationTest" time="0"/>
+  <testcase name="testCompleteOrderWorkflow" classname="com.ecommerce.service.OrderServiceIntegrationTest" time="0"/>
+  <testcase name="testAddItemToOrderFailsForNonExistentProduct" classname="com.ecommerce.service.OrderServiceIntegrationTest" time="0"/>
+  <testcase name="testCancelOrderFailsForNonExistentOrder" classname="com.ecommerce.service.OrderServiceIntegrationTest" time="0.001"/>
+  <testcase name="testCancelPaidOrderTriggersRefund" classname="com.ecommerce.service.OrderServiceIntegrationTest" time="0"/>
+  <testcase name="testCalculateOrderTotalsThrowsExceptionForNonExistentOrder" classname="com.ecommerce.service.OrderServiceIntegrationTest" time="0"/>
+  <testcase name="testClearOrders" classname="com.ecommerce.service.OrderServiceIntegrationTest" time="0.001"/>
+  <testcase name="testCancelOrderFailsForNonCancellableOrder" classname="com.ecommerce.service.OrderServiceIntegrationTest" time="0"/>
+  <testcase name="testAddItemToOrder" classname="com.ecommerce.service.OrderServiceIntegrationTest" time="0"/>
+  <testcase name="testAddItemToOrderFailsForInsufficientStock" classname="com.ecommerce.service.OrderServiceIntegrationTest" time="0"/>
+</testsuite>

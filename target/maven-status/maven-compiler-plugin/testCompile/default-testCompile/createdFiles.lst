@@ -1,0 +1,6 @@
+com/ecommerce/service/OrderServiceIntegrationTest.class
+com/ecommerce/model/CustomerTest.class
+com/ecommerce/model/OrderTest.class
+com/ecommerce/model/ProductTest.class
+com/ecommerce/service/PaymentServiceTest.class
+com/ecommerce/service/InventoryServiceTest.class
